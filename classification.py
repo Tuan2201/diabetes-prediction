@@ -1,5 +1,5 @@
 import pandas as pd
-from ydata_profiling import ProfileReport
+# from ydata_profiling import ProfileReport
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.preprocessing import StandardScaler
 from sklearn.ensemble import RandomForestClassifier
@@ -48,9 +48,9 @@ model.fit(x_train, y_train)
 # print("---------")
 # # pickle.dump([model, scaler], open("model.pkl", 'wb'))
 y_predict = model.predict(x_test)
-print(y_predict)
-y_predict = model.predict_proba(x_test)
-print(y_predict)
-# print(classification_report(y_test, y_predict))
+# print(y_predict)
+# y_predict = model.predict_proba(x_test)
+# print(y_predict)
+print(classification_report(y_test, y_predict))
 
 
